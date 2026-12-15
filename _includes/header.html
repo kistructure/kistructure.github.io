@@ -1,9 +1,8 @@
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="{{ '/' | relative_url }}">
-      <span class="brand-mark" aria-hidden="true"></span>
       <span class="brand-text">
-        <strong>{{ site.title }}</strong>
+        {% include logo.svg %}
         <small>{{ site.subtitle }}</small>
       </span>
     </a>

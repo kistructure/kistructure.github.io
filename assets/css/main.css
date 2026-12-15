@@ -33,7 +33,7 @@ h1, h2, h3, h4 { color: var(--ink); line-height: 1.3; margin: 0 0 .5em; }
 
 /* ---------- Header ---------- */
 .site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-top: 4px solid var(--kist-red); border-bottom: 1px solid var(--line); }
-.header-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 16px; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 78px; gap: 16px; }
 .brand { display: flex; align-items: center; gap: 12px; color: var(--ink); }
 .brand:hover { text-decoration: none; }
 .brand-mark { width: 36px; height: 36px; border-radius: 8px; flex-shrink: 0;
@@ -41,9 +41,10 @@ h1, h2, h3, h4 { color: var(--ink); line-height: 1.3; margin: 0 0 .5em; }
     repeating-linear-gradient(45deg, rgba(255,255,255,.35) 0 2px, transparent 2px 7px),
     repeating-linear-gradient(-45deg, rgba(255,255,255,.2) 0 2px, transparent 2px 7px),
     var(--kist-red); }
-.brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.15; gap: 3px; }
+.brand-logo { height: 40px; width: auto; display: block; align-self: flex-start; }
 .brand-text strong { font-size: 1.2rem; letter-spacing: -.01em; }
-.brand-text small { font-size: .74rem; color: var(--muted); }
+.brand-text small { font-size: .72rem; color: var(--muted); letter-spacing: .01em; }
 .header-right { display: flex; align-items: center; gap: 12px; }
 .org-logo { padding-left: 20px; margin-left: 4px; border-left: 1px solid var(--line); }
 .org-logo img { height: 34px; width: auto; }
@@ -220,7 +221,7 @@ ul.plain { padding-left: 18px; margin: 0 0 8px; }
 @media (max-width: 920px) {
   .nav-toggle { display: block; }
   .org-logo { display: none; }
-  .site-nav { position: fixed; top: 76px; left: 0; right: 0; bottom: 0; background: #fff; overflow-y: auto; transform: translateX(100%); transition: .25s; }
+  .site-nav { position: fixed; top: 82px; left: 0; right: 0; bottom: 0; background: #fff; overflow-y: auto; transform: translateX(100%); transition: .25s; }
   .site-nav.open { transform: none; }
   .site-nav > ul { flex-direction: column; padding: 12px 24px 40px; }
   .nav-link { padding: 14px 0 6px; font-size: 1.05rem; }
