@@ -6,6 +6,7 @@
 - title: Members
   children:
     - { title: PI, url: /members/pi/ }
+    - { title: Engineer, url: /members/engineer/ }
     - { title: Post-doc, url: /members/postdoc/ }
     - { title: Students, url: /members/students/ }
     - { title: Interns, url: /members/interns/ }

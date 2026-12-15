@@ -23,6 +23,14 @@ pi:
       - "[Year–Present] [Position], KIST"
       - "[Year–Year] [Position], [Institution]"
 
+engineer:
+  - name: "[Engineer Name]"
+    name_ko: "[이름]"
+    position: Research Engineer
+    email: "[email@example.com]"
+    photo: ""
+    interests: [Area 1, Area 2]
+
 postdoc:
   - name: "[Post-doc Name]"
     name_ko: "[이름]"

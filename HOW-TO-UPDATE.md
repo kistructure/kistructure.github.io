@@ -18,7 +18,7 @@
 | 상단 메뉴 | `_data/navigation.yml` |
 | 메인 배너 슬라이드 사진 | `_data/hero.yml` + 사진은 `assets/img/hero/` |
 | 연구 분야 (Research Topics, 메인 화면) | `_data/research.yml` |
-| 구성원 (PI / Post-doc / Students / Interns / Alumni) | `_data/members.yml` + 사진은 `assets/img/members/` |
+| 구성원 (PI / Engineer / Post-doc / Students / Interns / Alumni) | `_data/members.yml` + 사진은 `assets/img/members/` |
 | 논문 (4개 카테고리) | `_data/publications.yml` |
 | 뉴스 | `_data/news.yml` |
 | 갤러리 | `_data/gallery.yml` + 사진은 `assets/img/gallery/` |
