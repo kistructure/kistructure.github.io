@@ -8,12 +8,9 @@ permalink: /contact/
 <div class="contact-grid" markdown="0">
   <div class="contact-card">
     <h2>Join Us</h2>
-    <!-- TODO: 모집 안내 문구를 수정하세요 -->
-    <p>KI-STructure Lab is always looking for motivated graduate students (M.S., Ph.D., integrated M.S.–Ph.D.),
-    post-doctoral researchers and undergraduate interns interested in composite structures,
-    structural design, computational mechanics and experiments.</p>
-    <p>If you are interested, please send your CV and a brief statement of research interests to the PI by email.</p>
-    <p class="muted">[Placeholder] 대학원 진학 및 학부연구생 문의를 환영합니다. 이메일로 연락 주세요.</p>
+    <p>KI-STructure Lab은 복합재료와 구조 설계의 미래를 함께 열어갈 열정적이고 도전적인 연구자를 언제나 환영합니다.<br>
+    학생 연구원, 인턴, 박사후연구원(Post-doc) 지원 및 진학 관련 문의는 CV를 첨부하여 <a href="mailto:hichoi@kist.re.kr">hichoi@kist.re.kr</a> 로 연락 주시기 바랍니다.</p>
+    <p>KI-STructure Lab always welcomes passionate and motivated researchers to shape the future of composite structures with us. For inquiries about graduate study, internships, or postdoctoral positions, please send your CV to <a href="mailto:hichoi@kist.re.kr">hichoi@kist.re.kr</a>.</p>
   </div>
   <div class="contact-card">
     <h2>Contact</h2>
