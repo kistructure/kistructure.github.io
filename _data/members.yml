@@ -6,15 +6,15 @@
 # ============================================================
 
 pi:
-  - name: "[PI Name]"
-    name_ko: "[교수 이름]"
-    position: "[Position, e.g. Senior Research Scientist]"   # TODO: 직위
+  - name: "Hoil Choi, Ph.D."
+    name_ko: "최호일"
+    position: Researcher
     affiliation: "[Center/Division], KIST"
     email: "hichoi@kist.re.kr"
     phone: "063-219-8175"
-    office: "[Room ###, Building ##]"
-    photo: ""
-    interests: [Composite structures, Structural design, Optimization]
+    office: "연구3동 R3351"
+    photo: "hoil-choi.jpg"
+    interests: ["Multiscale modeling of Composite Materials", "AI-driven Materials Design & Structural Optimization"]
     education:
       - "[Ph.D.], [Major], [University], [Year]"
       - "[M.S.], [Major], [University], [Year]"
