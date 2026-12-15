@@ -26,5 +26,7 @@ permalink: /contact/
 </div>
 
 {% if site.lab.map_embed_url and site.lab.map_embed_url != "" %}
-<div class="map"><iframe src="{{ site.lab.map_embed_url }}" loading="lazy" title="Map" allowfullscreen></iframe></div>
+<h2>Location</h2>
+<div class="map"><iframe src="{{ site.lab.map_embed_url }}" loading="lazy" title="Map" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+{% if site.lab.map_links %}<p class="map-links">{% for l in site.lab.map_links %}<a class="btn-outline" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.title }}</a>{% endfor %}</p>{% endif %}
 {% endif %}

@@ -244,3 +244,6 @@ ul.plain { padding-left: 18px; margin: 0 0 8px; }
   .news-item { flex-direction: column; gap: 2px; }
   .brand-text small { display: none; }
 }
+.map-links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+.btn-outline { padding: 6px 16px; border: 1px solid var(--kist-red); border-radius: 999px; font-size: .88rem; font-weight: 600; }
+.btn-outline:hover { background: var(--kist-red); color: #fff; text-decoration: none; }
