@@ -1,4 +1,5 @@
 # 새 소식은 맨 위에 추가하세요. (최신순으로 메인 화면에 3개까지 표시)
+# link: 기사/외부 링크 (있으면 메인 화면에서 누를 때 그 링크로 이동, 없으면 News 페이지로 이동)
 - date: 2026-12-15
   title: KI-STructure Lab website is open
   body: The new homepage of the KI-STructure Lab has been launched.

@@ -59,7 +59,8 @@ layout: default
       <ul class="news-list compact">
         {% assign items = site.data.news | sort: "date" | reverse %}
         {% for n in items limit: 3 %}
-        <li class="news-item"><time>{{ n.date | date: "%Y.%m.%d" }}</time><div><h3>{{ n.title }}</h3></div></li>
+        {% if n.link and n.link != "" %}{% assign nhref = n.link %}{% else %}{% capture nhref %}{{ '/board/news/' | relative_url }}#news-{{ n.date | date: "%Y%m%d" }}-{{ n.title | slugify }}{% endcapture %}{% endif %}
+        <li class="news-item"><time>{{ n.date | date: "%Y.%m.%d" }}</time><div><h3><a class="item-link" href="{{ nhref }}"{% if n.link and n.link != "" %} target="_blank" rel="noopener"{% endif %}>{{ n.title }}</a></h3></div></li>
         {% endfor %}
       </ul>
     </div>
@@ -71,7 +72,8 @@ layout: default
       <ul class="news-list compact">
         {% assign recent = site.data.publications.international_journal | sort: "date" | reverse %}
         {% for p in recent limit: 3 %}
-        <li class="news-item"><time>{{ p.year }}</time><div><h3>{{ p.title }}</h3><p class="muted"><em>{{ p.venue }}</em></p></div></li>
+        {% if p.link and p.link != "" %}{% assign phref = p.link %}{% elsif p.doi and p.doi != "" %}{% assign phref = 'https://doi.org/' | append: p.doi %}{% else %}{% assign phref = '/publications/international-journal/' | relative_url %}{% endif %}
+        <li class="news-item"><time>{{ p.year }}</time><div><h3><a class="item-link" href="{{ phref }}" target="_blank" rel="noopener">{{ p.title }}</a></h3><p class="muted"><em>{{ p.venue }}</em></p></div></li>
         {% endfor %}
       </ul>
     </div>

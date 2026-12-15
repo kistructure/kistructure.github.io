@@ -277,3 +277,6 @@ ul.plain { padding-left: 18px; margin: 0 0 8px; }
 .pub-cover.placeholder { height: 122px; display: flex; align-items: flex-end; padding: 10px 8px; background: linear-gradient(160deg, var(--kist-darkgray), var(--ink)); border-top: 4px solid var(--kist-red); color: #fff; font-size: .7rem; font-weight: 700; line-height: 1.25; }
 .location-address { margin: 0 0 14px; font-weight: 600; color: var(--ink); }
 .location-address::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--kist-red); margin-right: 10px; vertical-align: middle; }
+a.item-link { color: inherit; }
+a.item-link:hover { color: var(--kist-red); text-decoration: none; }
+.news-item:target { background: #FFF4F1; }

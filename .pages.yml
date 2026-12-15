@@ -94,6 +94,7 @@ content:
       - { name: date, label: 날짜, type: date, options: { format: "yyyy-MM-dd" } }
       - { name: title, label: 제목, type: string, required: true }
       - { name: body, label: 내용, type: text }
+      - { name: link, label: "기사 / 외부 링크 (선택)", type: string }
 
   - name: gallery
     label: Gallery (사진)

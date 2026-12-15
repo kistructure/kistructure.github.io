@@ -8,10 +8,10 @@ narrow: true
 <ul class="news-list">
   {% assign items = site.data.news | sort: "date" | reverse %}
   {% for n in items %}
-  <li class="news-item">
+  <li class="news-item" id="news-{{ n.date | date: "%Y%m%d" }}-{{ n.title | slugify }}">
     <time>{{ n.date | date: "%Y.%m.%d" }}</time>
     <div>
-      <h3>{{ n.title }}</h3>
+      <h3>{% if n.link and n.link != "" %}<a class="item-link" href="{{ n.link }}" target="_blank" rel="noopener">{{ n.title }}</a>{% else %}{{ n.title }}{% endif %}</h3>
       {% if n.body %}<div class="news-body">{{ n.body | markdownify }}</div>{% endif %}
     </div>
   </li>
