@@ -62,12 +62,17 @@
   });
 })();
 
-// 주소에 #위치가 있으면 이미지 로딩이 끝난 뒤 다시 정확히 그 위치로 스크롤
+// 주소에 #위치가 있으면 글꼴/이미지 로딩이 끝난 뒤 다시 정확히 그 위치로 스크롤
 (function () {
+  if (!location.hash) return;
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   function go() {
-    if (!location.hash) return;
     var el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    if (el) el.scrollIntoView({ block: 'start' });
+    if (!el) return;
+    var y = el.getBoundingClientRect().top + window.pageYOffset - 96;
+    window.scrollTo({ top: y, left: 0, behavior: 'instant' });
   }
-  if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+  go();
+  window.addEventListener('load', function () { go(); setTimeout(go, 300); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(go);
 })();
