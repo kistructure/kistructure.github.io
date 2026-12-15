@@ -1,0 +1,39 @@
+{% assign people = site.data.members[include.group] %}
+{% if people and people.size > 0 %}
+<div class="member-grid{% if include.featured %} featured{% endif %}">
+  {% for m in people %}
+  <article class="member-card">
+    <div class="member-photo">
+      {% if m.photo and m.photo != "" %}
+        <img src="{{ '/assets/img/members/' | append: m.photo | relative_url }}" alt="{{ m.name }}">
+      {% else %}
+        <span class="initials" aria-hidden="true">{{ m.name | remove: '[' | slice: 0, 1 }}</span>
+      {% endif %}
+    </div>
+    <div class="member-info">
+      <h3>{{ m.name }}{% if m.name_ko %} <span class="ko">{{ m.name_ko }}</span>{% endif %}</h3>
+      <p class="member-position">{{ m.position }}</p>
+      {% if m.affiliation %}<p class="muted">{{ m.affiliation }}</p>{% endif %}
+      <ul class="member-contact">
+        {% if m.email %}<li><span>Email</span> <a href="mailto:{{ m.email }}">{{ m.email }}</a></li>{% endif %}
+        {% if m.phone %}<li><span>Tel</span> {{ m.phone }}</li>{% endif %}
+        {% if m.office %}<li><span>Office</span> {{ m.office }}</li>{% endif %}
+      </ul>
+      {% if m.interests %}
+      <div class="tags">{% for t in m.interests %}<span class="tag">{{ t }}</span>{% endfor %}</div>
+      {% endif %}
+      {% if m.education %}
+      <h4>Education</h4>
+      <ul class="plain">{% for e in m.education %}<li>{{ e }}</li>{% endfor %}</ul>
+      {% endif %}
+      {% if m.experience %}
+      <h4>Experience</h4>
+      <ul class="plain">{% for e in m.experience %}<li>{{ e }}</li>{% endfor %}</ul>
+      {% endif %}
+    </div>
+  </article>
+  {% endfor %}
+</div>
+{% else %}
+<p class="empty">There are currently no members in this category. We are recruiting — see <a href="{{ '/contact/' | relative_url }}">Join Us</a>.</p>
+{% endif %}

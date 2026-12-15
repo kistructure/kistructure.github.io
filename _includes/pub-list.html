@@ -1,0 +1,26 @@
+{% assign pubs = site.data.publications[include.category] %}
+{% if pubs and pubs.size > 0 %}
+{% assign by_year = pubs | group_by: "year" | sort: "name" | reverse %}
+{% assign counter = pubs.size %}
+{% for group in by_year %}
+<h2 class="year-heading">{{ group.name }}</h2>
+<ol class="pub-list">
+  {% for p in group.items %}
+  <li class="pub-item">
+    <span class="pub-num">{{ counter }}</span>
+    <div>
+      <p class="pub-title">{{ p.title }}</p>
+      <p class="pub-authors">{{ p.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+      <p class="pub-venue"><em>{{ p.venue }}</em>{% if p.details and p.details != "" %}, {{ p.details }}{% endif %} ({{ p.year }})
+        {% if p.doi and p.doi != "" %}<a class="pub-link" href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">DOI</a>{% endif %}
+        {% if p.link and p.link != "" %}<a class="pub-link" href="{{ p.link }}" target="_blank" rel="noopener">Link</a>{% endif %}
+      </p>
+    </div>
+  </li>
+  {% assign counter = counter | minus: 1 %}
+  {% endfor %}
+</ol>
+{% endfor %}
+{% else %}
+<p class="empty">To be updated.</p>
+{% endif %}

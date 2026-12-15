@@ -1,0 +1,56 @@
+# ============================================================
+#  구성원 목록
+#  - 사진: assets/img/members/ 폴더에 올리고 photo에 파일 이름을 적으세요.
+#          (비워두면 이니셜 아이콘이 표시됩니다)
+#  - 항목을 추가하려면 "- name:" 블록을 통째로 복사해서 붙여넣으세요.
+# ============================================================
+
+pi:
+  - name: "[PI Name]"
+    name_ko: "[교수 이름]"
+    position: "[Position, e.g. Senior Research Scientist]"   # TODO: 직위
+    affiliation: "[Center/Division], KIST"
+    email: "[pi-email@example.com]"
+    phone: "[+82-00-0000-0000]"
+    office: "[Room ###, Building ##]"
+    photo: ""
+    interests: [Composite structures, Structural design, Optimization]
+    education:
+      - "[Ph.D.], [Major], [University], [Year]"
+      - "[M.S.], [Major], [University], [Year]"
+      - "[B.S.], [Major], [University], [Year]"
+    experience:
+      - "[Year–Present] [Position], KIST"
+      - "[Year–Year] [Position], [Institution]"
+
+postdoc:
+  - name: "[Post-doc Name]"
+    name_ko: "[이름]"
+    position: Post-doctoral Researcher
+    email: "[email@example.com]"
+    photo: ""
+    interests: [Research interest 1, Research interest 2]
+    education:
+      - "[Ph.D.], [Major], [University], [Year]"
+
+students:
+  - name: "[Student Name]"
+    name_ko: "[이름]"
+    position: Ph.D. Student
+    email: "[email@example.com]"
+    photo: ""
+    interests: [Research interest 1, Research interest 2]
+  - name: "[Student Name]"
+    name_ko: "[이름]"
+    position: M.S. Student
+    email: "[email@example.com]"
+    photo: ""
+    interests: [Research interest 1, Research interest 2]
+
+interns:
+  - name: "[Intern Name]"
+    name_ko: "[이름]"
+    position: Undergraduate Intern
+    email: "[email@example.com]"
+    photo: ""
+    interests: [Research interest]

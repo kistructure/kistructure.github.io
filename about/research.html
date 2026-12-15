@@ -1,0 +1,25 @@
+---
+layout: page
+title: Research Topics
+lead: "Our research covers the full design cycle of composite structures."
+permalink: /about/research/
+---
+<div class="research-list">
+  {% for r in site.data.research %}
+  <article class="research-item">
+    <div class="research-media">
+      {% if r.image and r.image != "" %}
+        <img src="{{ r.image | relative_url }}" alt="{{ r.title }}">
+      {% else %}
+        <div class="weave" aria-hidden="true"><span>{{ forloop.index | prepend: '0' }}</span></div>
+      {% endif %}
+    </div>
+    <div class="research-text">
+      <h2>{{ r.title }}</h2>
+      <p class="lead-sm">{{ r.summary }}</p>
+      <p>{{ r.details }}</p>
+      <div class="tags">{% for k in r.keywords %}<span class="tag">{{ k }}</span>{% endfor %}</div>
+    </div>
+  </article>
+  {% endfor %}
+</div>

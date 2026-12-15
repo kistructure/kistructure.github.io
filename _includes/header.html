@@ -1,0 +1,36 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">
+        <strong>{{ site.title }}</strong>
+        <small>{{ site.subtitle }}</small>
+      </span>
+    </a>
+    <div class="header-right">
+    {% if site.lab.org_logo and site.lab.org_logo != "" %}
+    <a class="org-logo" href="{{ site.lab.org_url }}" target="_blank" rel="noopener"><img src="{{ site.lab.org_logo | relative_url }}" alt="KIST"></a>
+    {% endif %}
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        {% for item in site.data.navigation %}
+        {% assign first = item.children | first %}
+        {% assign section = first.url | split: '/' %}
+        {% assign section_path = '/' | append: section[1] | append: '/' %}
+        <li class="nav-item{% if page.url contains section_path %} active{% endif %}">
+          <a href="{{ first.url | relative_url }}" class="nav-link">{{ item.title }}</a>
+          <ul class="dropdown">
+            {% for child in item.children %}
+            <li><a href="{{ child.url | relative_url }}"{% if page.url == child.url %} class="current"{% endif %}>{{ child.title }}</a></li>
+            {% endfor %}
+          </ul>
+        </li>
+        {% endfor %}
+      </ul>
+    </nav>
+    </div>
+  </div>
+</header>

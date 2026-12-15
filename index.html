@@ -1,0 +1,73 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="hero-pattern" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <p class="eyebrow light">{{ site.lab.affiliation }}</p>
+    <h1>KI-STructure Lab</h1>
+    <p class="hero-sub">Composite Structures Design Laboratory</p>
+    <p class="hero-text">We design, analyze and test lightweight, high-performance composite structures — from laminate to full-scale structure.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="{{ '/about/research/' | relative_url }}">Research Topics</a>
+      <a class="btn ghost" href="{{ '/contact/' | relative_url }}">Join Us</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Research</h2>
+      <a href="{{ '/about/research/' | relative_url }}" class="more">View all &rarr;</a>
+    </div>
+    <div class="card-grid four">
+      {% for r in site.data.research %}
+      <a class="card research-card" href="{{ '/about/research/' | relative_url }}">
+        <span class="card-num">{{ forloop.index | prepend: '0' }}</span>
+        <h3>{{ r.title }}</h3>
+        <p>{{ r.summary }}</p>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container two-col">
+    <div>
+      <div class="section-head">
+        <h2>News</h2>
+        <a href="{{ '/board/news/' | relative_url }}" class="more">More &rarr;</a>
+      </div>
+      <ul class="news-list compact">
+        {% assign items = site.data.news | sort: "date" | reverse %}
+        {% for n in items limit: 3 %}
+        <li class="news-item"><time>{{ n.date | date: "%Y.%m.%d" }}</time><div><h3>{{ n.title }}</h3></div></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div>
+      <div class="section-head">
+        <h2>Recent Publications</h2>
+        <a href="{{ '/publications/international-journal/' | relative_url }}" class="more">More &rarr;</a>
+      </div>
+      <ul class="news-list compact">
+        {% assign recent = site.data.publications.international_journal | sort: "year" | reverse %}
+        {% for p in recent limit: 3 %}
+        <li class="news-item"><time>{{ p.year }}</time><div><h3>{{ p.title }}</h3><p class="muted"><em>{{ p.venue }}</em></p></div></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section cta">
+  <div class="container cta-inner">
+    <div>
+      <h2>Join KI-STructure</h2>
+      <p>We welcome graduate students, post-docs and undergraduate interns who are excited about composite structures.</p>
+    </div>
+    <a class="btn primary" href="{{ '/contact/' | relative_url }}">Contact us</a>
+  </div>
+</section>

@@ -1,0 +1,21 @@
+---
+layout: page
+title: Gallery
+lead: "Moments from the KI-STructure Lab."
+permalink: /board/gallery/
+---
+<div class="gallery-grid">
+  {% assign items = site.data.gallery | sort: "date" | reverse %}
+  {% for g in items %}
+  <figure class="gallery-item">
+    {% if g.image and g.image != "" %}
+      <a href="{{ '/assets/img/gallery/' | append: g.image | relative_url }}" target="_blank" rel="noopener">
+        <img src="{{ '/assets/img/gallery/' | append: g.image | relative_url }}" alt="{{ g.title }}" loading="lazy">
+      </a>
+    {% else %}
+      <div class="weave" aria-hidden="true"></div>
+    {% endif %}
+    <figcaption><strong>{{ g.title }}</strong><time>{{ g.date | date: "%Y.%m.%d" }}</time></figcaption>
+  </figure>
+  {% endfor %}
+</div>

@@ -1,0 +1,17 @@
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <div class="footer-brand">{{ site.lab.name }}</div>
+      <p>{{ site.subtitle }}<br>{{ site.lab.affiliation }}</p>
+      {% if site.lab.org_logo and site.lab.org_logo != "" %}
+      <a class="footer-logo" href="{{ site.lab.org_url }}" target="_blank" rel="noopener"><img src="{{ site.lab.org_logo | relative_url }}" alt="KIST"></a>
+      {% endif %}
+    </div>
+    <div>
+      <p>{{ site.lab.address }}<br>
+      Email: <a href="mailto:{{ site.lab.email }}">{{ site.lab.email }}</a><br>
+      Tel: {{ site.lab.phone }}</p>
+    </div>
+  </div>
+  <div class="container footer-bottom"><div>&copy; {{ site.time | date: '%Y' }} {{ site.lab.name }}. All rights reserved.</div></div>
+</footer>

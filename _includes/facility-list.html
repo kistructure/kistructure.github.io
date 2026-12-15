@@ -1,0 +1,19 @@
+{% assign items = site.data.facilities[include.group] %}
+<div class="card-grid">
+  {% for f in items %}
+  <article class="card facility-card">
+    <div class="card-media">
+      {% if f.image and f.image != "" %}
+        <img src="{{ '/assets/img/facilities/' | append: f.image | relative_url }}" alt="{{ f.name }}">
+      {% else %}
+        <div class="weave" aria-hidden="true"></div>
+      {% endif %}
+    </div>
+    <div class="card-body">
+      <h3>{{ f.name }}</h3>
+      {% if f.model and f.model != "" %}<p class="muted">{{ f.model }}</p>{% endif %}
+      <p>{{ f.description }}</p>
+    </div>
+  </article>
+  {% endfor %}
+</div>

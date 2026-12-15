@@ -1,0 +1,22 @@
+# Research Topics 페이지와 메인 화면에 표시되는 연구 분야입니다.
+# image: assets/img/ 아래 이미지 경로 (비워두면 기본 패턴이 표시됨)
+- title: Composite Structure Design & Optimization
+  summary: Layup, topology and shape optimization of laminated composite structures for lightweight, high-performance applications.
+  details: "[Placeholder] Describe the research goals, methods and representative results here."
+  keywords: [Laminate design, Topology optimization, Lightweight structures]
+  image: ""
+- title: Structural Analysis & Simulation
+  summary: Finite element modeling of composite structures, including progressive damage, buckling and multi-scale analysis.
+  details: "[Placeholder] Describe the research goals, methods and representative results here."
+  keywords: [FEM, Multi-scale modeling, Damage & failure]
+  image: ""
+- title: Experimental Mechanics & Testing
+  summary: Manufacturing and mechanical testing of composite specimens and structures to validate design and analysis methods.
+  details: "[Placeholder] Describe the research goals, methods and representative results here."
+  keywords: [Mechanical testing, Manufacturing, Validation]
+  image: ""
+- title: Data-driven Structural Design
+  summary: Machine learning and surrogate models to accelerate the design and evaluation of composite structures.
+  details: "[Placeholder] Describe the research goals, methods and representative results here."
+  keywords: [Machine learning, Surrogate models, Design automation]
+  image: ""

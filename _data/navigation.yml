@@ -1,0 +1,28 @@
+# 상단 메뉴. 순서를 바꾸거나 항목을 추가/삭제하려면 이 파일만 수정하면 됩니다.
+- title: About Lab
+  children:
+    - { title: Introduction, url: /about/ }
+    - { title: Research Topics, url: /about/research/ }
+- title: Members
+  children:
+    - { title: PI, url: /members/pi/ }
+    - { title: Post-doc, url: /members/postdoc/ }
+    - { title: Students, url: /members/students/ }
+    - { title: Interns, url: /members/interns/ }
+- title: Publications
+  children:
+    - { title: International Journal, url: /publications/international-journal/ }
+    - { title: Domestic Journal, url: /publications/domestic-journal/ }
+    - { title: International Conference, url: /publications/international-conference/ }
+    - { title: Domestic Conference, url: /publications/domestic-conference/ }
+- title: Facilities
+  children:
+    - { title: Experimental Facilities, url: /facilities/experimental/ }
+    - { title: Software, url: /facilities/software/ }
+- title: Board
+  children:
+    - { title: News, url: /board/news/ }
+    - { title: Gallery, url: /board/gallery/ }
+- title: Join Us
+  children:
+    - { title: Contact, url: /contact/ }

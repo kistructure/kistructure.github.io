@@ -1,0 +1,30 @@
+---
+layout: default
+---
+{% assign current_section = nil %}
+{% for item in site.data.navigation %}
+  {% for child in item.children %}
+    {% if child.url == page.url %}{% assign current_section = item %}{% endif %}
+  {% endfor %}
+{% endfor %}
+<section class="page-hero">
+  <div class="container">
+    {% if current_section %}<p class="eyebrow">{{ current_section.title }}</p>{% endif %}
+    <h1>{{ page.title }}</h1>
+    {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+  </div>
+</section>
+{% if current_section and current_section.children.size > 1 %}
+<nav class="subnav" aria-label="{{ current_section.title }}">
+  <div class="container">
+    {% for child in current_section.children %}
+    <a href="{{ child.url | relative_url }}"{% if child.url == page.url %} class="current"{% endif %}>{{ child.title }}</a>
+    {% endfor %}
+  </div>
+</nav>
+{% endif %}
+<section class="page-body">
+  <div class="container{% if page.narrow %} narrow{% endif %}">
+    {{ content }}
+  </div>
+</section>

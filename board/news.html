@@ -1,0 +1,19 @@
+---
+layout: page
+title: News
+lead: "Latest news from the KI-STructure Lab."
+permalink: /board/news/
+narrow: true
+---
+<ul class="news-list">
+  {% assign items = site.data.news | sort: "date" | reverse %}
+  {% for n in items %}
+  <li class="news-item">
+    <time>{{ n.date | date: "%Y.%m.%d" }}</time>
+    <div>
+      <h3>{{ n.title }}</h3>
+      {% if n.body %}<div class="news-body">{{ n.body | markdownify }}</div>{% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ul>

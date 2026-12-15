@@ -1,0 +1,36 @@
+# ============================================================
+#  KI-STructure 홈페이지 기본 설정
+#  이 파일을 수정한 뒤에는 사이트 반영까지 1~2분 정도 걸립니다.
+# ============================================================
+
+title: KI-STructure
+subtitle: Composite Structures Design Laboratory
+description: >-
+  KI-STructure Lab — research on the design, analysis and testing of
+  composite structures.
+
+# 연구실 기본 정보 (푸터와 Contact 페이지에 사용됩니다)
+lab:
+  name: KI-STructure Lab
+  affiliation: "Korea Institute of Science and Technology (KIST)"   # TODO: 소속 센터/부서명 추가
+  # KIST 로고: assets/img/ 에 로고 파일을 올리고 경로를 적으면 헤더 오른쪽 위와 푸터에 표시됩니다.
+  org_logo: ""                                      # 예: /assets/img/kist-logo.png
+  org_url: "https://www.kist.re.kr"
+  address: "[Room ###, Building ##, Address]"      # TODO: 연구실 주소
+  email: "[lab-email@example.com]"                 # TODO: 대표 이메일
+  phone: "[+82-00-0000-0000]"                      # TODO: 전화번호
+  map_embed_url: ""                                 # (선택) Google 지도 '퍼가기' 주소를 넣으면 Contact에 지도가 표시됩니다
+
+url: "https://kistructure.github.io"
+baseurl: ""
+
+theme: null
+markdown: kramdown
+timezone: Asia/Seoul
+
+exclude:
+  - README.md
+  - HOW-TO-UPDATE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
