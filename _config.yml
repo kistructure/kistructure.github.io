@@ -24,7 +24,7 @@ lab:
     - image: "/assets/img/kist-jb-logo.png"
       url: "https://jb.kist.re.kr/"
       alt: "KIST Jeonbuk Institute of Advanced Composite Materials"
-  address: "[Room ###, Building ##, Address]"      # TODO: 연구실 주소
+  address: "전북 완주군 봉동읍 추동로 92 한국과학기술연구원 전북 복합소재기술연구소"
   email: "[lab-email@example.com]"                 # TODO: 대표 이메일
   phone: "[+82-00-0000-0000]"                      # TODO: 전화번호
   map_embed_url: ""                                 # (선택) Google 지도 '퍼가기' 주소를 넣으면 Contact에 지도가 표시됩니다
