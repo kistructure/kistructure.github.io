@@ -131,8 +131,8 @@ a.card:hover { text-decoration: none; transform: translateY(-3px); box-shadow: v
 .cta .btn.primary:hover { background: var(--bg-alt); }
 
 /* ---------- Page header ---------- */
-.page-hero { background: linear-gradient(120deg, var(--ink), var(--kist-darkgray)); color: #fff; padding: 64px 0 56px; position: relative; overflow: hidden; }
-.page-hero::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(45deg, rgba(255,255,255,.05) 0 10px, transparent 10px 20px); }
+.page-hero { background: #2E2F2B url("../img/prepreg-twill.svg") repeat; background-size: 48px 48px; color: #fff; padding: 64px 0 56px; position: relative; overflow: hidden; border-bottom: 4px solid var(--kist-red); }
+.page-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(36,37,33,.92) 0%, rgba(36,37,33,.65) 45%, rgba(36,37,33,.15) 100%), linear-gradient(115deg, transparent 40%, rgba(255,255,255,.10) 55%, transparent 70%); }
 .page-hero .container { position: relative; }
 .page-hero .eyebrow { color: #fff; opacity: .85; }
 .page-hero .eyebrow::before { content: ""; display: inline-block; width: 24px; height: 3px; background: var(--kist-red); vertical-align: middle; margin-right: 10px; }
