@@ -1,0 +1,4 @@
+{%- comment -%} 이메일/전화번호를 크롤러가 읽지 못하게 뒤집어서 넣고, 화면에서는 JS로 복원합니다. 사용: {% include protect.html value=... type="email|tel" %} {%- endcomment -%}
+{%- assign protect_val = include.value | append: '' -%}
+{%- assign protect_rev = protect_val | replace: '@', '~' | split: '' | reverse | join: '' -%}
+<span class="protect" data-p="{{ protect_rev }}" data-t="{{ include.type | default: 'email' }}">{% if include.type != 'tel' %}<noscript>{{ protect_val | replace: '@', ' [at] ' | replace: '.', ' [dot] ' }}</noscript>{% endif %}</span>

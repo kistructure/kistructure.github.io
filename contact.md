@@ -9,15 +9,15 @@ permalink: /contact/
   <div class="contact-card">
     <h2>Join Us</h2>
     <p>KI-STructure Lab은 복합재료와 구조 설계의 미래를 함께 열어갈 열정적이고 도전적인 연구자를 언제나 환영합니다.<br>
-    학생 연구원, 인턴, 박사후연구원(Post-doc) 지원 및 진학 관련 문의는 CV를 첨부하여 <a href="mailto:hichoi@kist.re.kr">hichoi@kist.re.kr</a> 로 연락 주시기 바랍니다.</p>
-    <p>KI-STructure Lab always welcomes passionate and motivated researchers to shape the future of composite structures with us. For inquiries about graduate study, internships, or postdoctoral positions, please send your CV to <a href="mailto:hichoi@kist.re.kr">hichoi@kist.re.kr</a>.</p>
+    학생 연구원, 인턴, 박사후연구원(Post-doc) 지원 및 진학 관련 문의는 CV를 첨부하여 {% include protect.html value=site.lab.email type="email" %} 로 연락 주시기 바랍니다.</p>
+    <p>KI-STructure Lab always welcomes passionate and motivated researchers to shape the future of composite structures with us. For inquiries about graduate study, internships, or postdoctoral positions, please send your CV to {% include protect.html value=site.lab.email type="email" %}.</p>
   </div>
   <div class="contact-card">
     <h2>Contact</h2>
     <ul class="contact-list">
       <li><span>Address</span>{{ site.lab.address }}<br>{{ site.lab.affiliation }}</li>
-      <li><span>Email</span><a href="mailto:{{ site.lab.email }}">{{ site.lab.email }}</a></li>
-      <li><span>Tel</span>{{ site.lab.phone }}</li>
+      <li><span>Email</span>{% include protect.html value=site.lab.email type="email" %}</li>
+      <li><span>Tel</span>{% include protect.html value=site.lab.phone type="tel" %}</li>
     </ul>
   </div>
 </div>

@@ -16,8 +16,8 @@
       {% if m.affiliation %}<p class="muted">{{ m.affiliation }}</p>{% endif %}
       {% if m.current and m.current != "" %}<p class="muted">Now: {{ m.current }}</p>{% endif %}
       <ul class="member-contact">
-        {% if m.email and m.email != "" %}<li><span>Email</span> <a href="mailto:{{ m.email }}">{{ m.email }}</a></li>{% endif %}
-        {% if m.phone %}<li><span>Tel</span> {{ m.phone }}</li>{% endif %}
+        {% if m.email and m.email != "" %}<li><span>Email</span> {% include protect.html value=m.email type="email" %}</li>{% endif %}
+        {% if m.phone %}<li><span>Tel</span> {% include protect.html value=m.phone type="tel" %}</li>{% endif %}
         {% if m.office %}<li><span>Office</span> {{ m.office }}</li>{% endif %}
       </ul>
       {% if m.interests %}

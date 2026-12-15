@@ -13,8 +13,8 @@
     </div>
     <div>
       <p>{{ site.lab.address }}<br>
-      Email: <a href="mailto:{{ site.lab.email }}">{{ site.lab.email }}</a><br>
-      Tel: {{ site.lab.phone }}</p>
+      Email: {% include protect.html value=site.lab.email type="email" %}<br>
+      Tel: {% include protect.html value=site.lab.phone type="tel" %}</p>
     </div>
   </div>
   <div class="container footer-bottom"><div>&copy; {{ site.time | date: '%Y' }} {{ site.lab.name }}. All rights reserved.</div></div>

@@ -50,3 +50,14 @@
   window.addEventListener('popstate', function () { if (!box.hidden) hide(); });
   if (location.hash === '#photo') history.replaceState(null, '', location.pathname);
 })();
+
+// 이메일/전화번호 복원 (크롤러 방지: HTML에는 뒤집힌 문자열만 들어 있음)
+(function () {
+  document.querySelectorAll('.protect').forEach(function (el) {
+    var v = el.getAttribute('data-p').split('').reverse().join('').replace('~', '@');
+    var a = document.createElement('a');
+    a.textContent = v;
+    a.href = (el.getAttribute('data-t') === 'tel' ? 'tel:' + v.replace(/[^0-9+]/g, '') : 'mailto:' + v);
+    el.replaceWith(a);
+  });
+})();
