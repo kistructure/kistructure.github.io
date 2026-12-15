@@ -26,6 +26,29 @@
   var prev = document.querySelector('.hero-prev'), next = document.querySelector('.hero-next');
   if (prev) prev.addEventListener('click', function () { show(i - 1); start(); });
   if (next) next.addEventListener('click', function () { show(i + 1); start(); });
+  // 스와이프(모바일) / 마우스 드래그(데스크톱)로 넘기기
+  var hero = document.querySelector('.hero'), x0 = null, y0 = 0, dragged = false;
+  hero.addEventListener('pointerdown', function (e) {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    if (e.target.closest('.hero-controls')) return;
+    x0 = e.clientX; y0 = e.clientY; dragged = false;
+  });
+  hero.addEventListener('pointermove', function (e) {
+    if (x0 === null) return;
+    if (Math.abs(e.clientX - x0) > 10) { dragged = true; hero.classList.add('dragging'); }
+  });
+  function end(e) {
+    if (x0 === null) return;
+    var dx = e.clientX - x0, dy = e.clientY - y0;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) { show(dx < 0 ? i + 1 : i - 1); start(); }
+    x0 = null; hero.classList.remove('dragging');
+  }
+  hero.addEventListener('pointerup', end);
+  hero.addEventListener('pointercancel', function () { x0 = null; hero.classList.remove('dragging'); });
+  hero.addEventListener('pointerleave', end);
+  // 드래그한 뒤에는 버튼/링크 클릭이 눌리지 않게
+  hero.addEventListener('click', function (e) { if (dragged) { e.preventDefault(); e.stopPropagation(); dragged = false; } }, true);
+  hero.addEventListener('dragstart', function (e) { e.preventDefault(); });
   start();
 })();
 
