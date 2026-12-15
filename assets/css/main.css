@@ -267,3 +267,10 @@ ul.plain { padding-left: 18px; margin: 0 0 8px; }
 .pub-metrics { display: flex; gap: 6px; margin-top: 8px !important; }
 .metric { font-size: .78rem; font-weight: 700; padding: 2px 10px; border-radius: 4px; background: var(--bg-alt); color: var(--ink); border: 1px solid var(--line); }
 .metric.red { background: var(--kist-red); color: #fff; border-color: var(--kist-red); }
+.lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(20,20,18,.92); display: flex; align-items: center; justify-content: center; padding: 40px; cursor: zoom-out; }
+.lightbox[hidden] { display: none; }
+.lightbox figure { margin: 0; max-width: 100%; max-height: 100%; text-align: center; }
+.lightbox img { max-width: 100%; max-height: calc(100vh - 140px); margin: 0 auto; border-radius: 6px; cursor: default; }
+.lightbox figcaption { color: #fff; margin-top: 12px; font-weight: 600; }
+.lightbox-close { position: absolute; top: 18px; right: 22px; background: none; border: 0; color: #fff; font-size: 2.4rem; cursor: pointer; line-height: 1; }
+.lightbox-close:hover { color: var(--kist-red); }

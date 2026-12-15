@@ -28,3 +28,25 @@
   if (next) next.addEventListener('click', function () { show(i + 1); start(); });
   start();
 })();
+
+// 갤러리 사진 크게 보기 (같은 창에서 열리고, 뒤로가기/ESC/바깥 클릭으로 닫힘)
+(function () {
+  var box = document.querySelector('.lightbox');
+  if (!box) return;
+  var img = box.querySelector('img'), cap = box.querySelector('figcaption');
+  function open(a, push) {
+    img.src = a.getAttribute('href'); img.alt = a.dataset.title || '';
+    cap.textContent = a.dataset.title || '';
+    box.hidden = false; document.body.style.overflow = 'hidden';
+    if (push) history.pushState({ lightbox: true }, '', '#photo');
+  }
+  function hide() { box.hidden = true; document.body.style.overflow = ''; }
+  document.querySelectorAll('.lightbox-link').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); open(a, true); });
+  });
+  function close() { if (history.state && history.state.lightbox) history.back(); else hide(); }
+  box.addEventListener('click', function (e) { if (e.target !== img) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !box.hidden) close(); });
+  window.addEventListener('popstate', function () { if (!box.hidden) hide(); });
+  if (location.hash === '#photo') history.replaceState(null, '', location.pathname);
+})();

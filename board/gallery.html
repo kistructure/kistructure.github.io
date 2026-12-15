@@ -9,7 +9,7 @@ permalink: /board/gallery/
   {% for g in items %}
   <figure class="gallery-item">
     {% if g.image and g.image != "" %}
-      <a href="{{ '/assets/img/gallery/' | append: g.image | relative_url }}" target="_blank" rel="noopener">
+      <a class="lightbox-link" href="{{ '/assets/img/gallery/' | append: g.image | relative_url }}" data-title="{{ g.title }}">
         <img src="{{ '/assets/img/gallery/' | append: g.image | relative_url }}" alt="{{ g.title }}" loading="lazy">
       </a>
     {% else %}
@@ -18,4 +18,9 @@ permalink: /board/gallery/
     <figcaption><strong>{{ g.title }}</strong><time>{{ g.date | date: "%Y.%m.%d" }}</time></figcaption>
   </figure>
   {% endfor %}
+</div>
+
+<div class="lightbox" hidden>
+  <button class="lightbox-close" aria-label="Close">&times;</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
 </div>
