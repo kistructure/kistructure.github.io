@@ -25,8 +25,8 @@ lab:
       url: "https://jb.kist.re.kr/"
       alt: "KIST Jeonbuk Institute of Advanced Composite Materials"
   address: "전북 완주군 봉동읍 추동로 92 한국과학기술연구원 전북 복합소재기술연구소"
-  email: "[lab-email@example.com]"                 # TODO: 대표 이메일
-  phone: "[+82-00-0000-0000]"                      # TODO: 전화번호
+  email: "hichoi@kist.re.kr"
+  phone: "063-219-8175"
   map_embed_url: "https://maps.google.com/maps?q=%EC%A0%84%EB%B6%81%20%EC%99%84%EC%A3%BC%EA%B5%B0%20%EB%B4%89%EB%8F%99%EC%9D%8D%20%EC%B6%94%EB%8F%99%EB%A1%9C%2092%20%ED%95%9C%EA%B5%AD%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%97%B0%EA%B5%AC%EC%9B%90&z=16&output=embed"
   map_links:
     - { title: "Google 지도", url: "https://www.google.com/maps/search/?api=1&query=%EC%A0%84%EB%B6%81%20%EC%99%84%EC%A3%BC%EA%B5%B0%20%EB%B4%89%EB%8F%99%EC%9D%8D%20%EC%B6%94%EB%8F%99%EB%A1%9C%2092%20%ED%95%9C%EA%B5%AD%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%97%B0%EA%B5%AC%EC%9B%90" }

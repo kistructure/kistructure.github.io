@@ -10,8 +10,8 @@ pi:
     name_ko: "[교수 이름]"
     position: "[Position, e.g. Senior Research Scientist]"   # TODO: 직위
     affiliation: "[Center/Division], KIST"
-    email: "[pi-email@example.com]"
-    phone: "[+82-00-0000-0000]"
+    email: "hichoi@kist.re.kr"
+    phone: "063-219-8175"
     office: "[Room ###, Building ##]"
     photo: ""
     interests: [Composite structures, Structural design, Optimization]
