@@ -3,8 +3,12 @@
     <div>
       <div class="footer-brand">{{ site.lab.name }}</div>
       <p>{{ site.subtitle }}<br>{{ site.lab.affiliation }}</p>
-      {% if site.lab.org_logo and site.lab.org_logo != "" %}
-      <a class="footer-logo" href="{{ site.lab.org_url }}" target="_blank" rel="noopener"><img src="{{ site.lab.org_logo | relative_url }}" alt="KIST"></a>
+      {% if site.lab.footer_logos %}
+      <div class="footer-logos">
+        {% for l in site.lab.footer_logos %}
+        <a class="footer-logo" href="{{ l.url }}" target="_blank" rel="noopener"><img src="{{ l.image | relative_url }}" alt="{{ l.alt }}"></a>
+        {% endfor %}
+      </div>
       {% endif %}
     </div>
     <div>

@@ -35,7 +35,7 @@
 ## KIST 로고 넣기
 1. `assets/img/` 폴더에 로고 파일(예: `kist-logo.png`, 배경 투명 PNG 권장)을 업로드합니다.
 2. `_config.yml`의 `org_logo: ""` 를 `org_logo: "/assets/img/kist-logo.png"` 로 바꿉니다.
-3. 헤더 오른쪽 위와 푸터에 로고가 표시됩니다.
+3. 헤더 오른쪽 위에 로고가 표시됩니다. 푸터 로고는 `_config.yml`의 `footer_logos` 목록에서 추가/삭제합니다.
 
 ## 색상 (KIST CI 전용색상)
 - KIST RED `#E44126` — 강조색 (버튼, 메뉴 선택, 포인트 선)

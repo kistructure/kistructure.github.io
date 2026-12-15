@@ -206,8 +206,9 @@ ul.plain { padding-left: 18px; margin: 0 0 8px; }
 .footer-brand { color: #fff; font-weight: 700; font-size: 1.15rem; margin-bottom: 6px; }
 .site-footer p { margin: 0; }
 .site-footer a { color: #fff; }
-.footer-logo { display: inline-block; background: #fff; padding: 10px 14px; border-radius: 6px; margin-top: 14px; }
-.footer-logo img { height: 36px; width: auto; }
+.footer-logos { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.footer-logo { display: flex; align-items: center; background: #fff; padding: 10px 14px; border-radius: 6px; }
+.footer-logo img { height: 40px; width: auto; }
 .footer-bottom > div { border-top: 1px solid rgba(255,255,255,.12); padding-top: 16px; }
 .footer-bottom { padding-bottom: 24px; font-size: .8rem; color: var(--kist-gray); }
 
