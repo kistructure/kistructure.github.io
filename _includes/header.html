@@ -8,9 +8,6 @@
       </span>
     </a>
     <div class="header-right">
-    {% if site.lab.org_logo and site.lab.org_logo != "" %}
-    <a class="org-logo" href="{{ site.lab.org_url }}" target="_blank" rel="noopener"><img src="{{ site.lab.org_logo | relative_url }}" alt="KIST"></a>
-    {% endif %}
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
@@ -31,6 +28,9 @@
         {% endfor %}
       </ul>
     </nav>
+    {% if site.lab.org_logo and site.lab.org_logo != "" %}
+    <a class="org-logo" href="{{ site.lab.org_url }}" target="_blank" rel="noopener"><img src="{{ site.lab.org_logo | relative_url }}" alt="KIST"></a>
+    {% endif %}
     </div>
   </div>
 </header>

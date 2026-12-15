@@ -14,7 +14,7 @@ lab:
   name: KI-STructure Lab
   affiliation: "Korea Institute of Science and Technology (KIST)"   # TODO: 소속 센터/부서명 추가
   # KIST 로고: assets/img/ 에 로고 파일을 올리고 경로를 적으면 헤더 오른쪽 위와 푸터에 표시됩니다.
-  org_logo: ""                                      # 예: /assets/img/kist-logo.png
+  org_logo: "/assets/img/kist-logo.png"
   org_url: "https://www.kist.re.kr"
   address: "[Room ###, Building ##, Address]"      # TODO: 연구실 주소
   email: "[lab-email@example.com]"                 # TODO: 대표 이메일

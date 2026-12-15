@@ -44,8 +44,9 @@ h1, h2, h3, h4 { color: var(--ink); line-height: 1.3; margin: 0 0 .5em; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
 .brand-text strong { font-size: 1.2rem; letter-spacing: -.01em; }
 .brand-text small { font-size: .74rem; color: var(--muted); }
-.header-right { display: flex; align-items: center; gap: 20px; }
-.org-logo img { height: 30px; width: auto; }
+.header-right { display: flex; align-items: center; gap: 12px; }
+.org-logo { padding-left: 20px; margin-left: 4px; border-left: 1px solid var(--line); }
+.org-logo img { height: 34px; width: auto; }
 
 .site-nav > ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 4px; }
 .nav-item { position: relative; }
@@ -206,7 +207,7 @@ ul.plain { padding-left: 18px; margin: 0 0 8px; }
 .site-footer p { margin: 0; }
 .site-footer a { color: #fff; }
 .footer-logo { display: inline-block; background: #fff; padding: 10px 14px; border-radius: 6px; margin-top: 14px; }
-.footer-logo img { height: 30px; width: auto; }
+.footer-logo img { height: 36px; width: auto; }
 .footer-bottom > div { border-top: 1px solid rgba(255,255,255,.12); padding-top: 16px; }
 .footer-bottom { padding-bottom: 24px; font-size: .8rem; color: var(--kist-gray); }
 
