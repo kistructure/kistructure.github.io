@@ -61,3 +61,13 @@
     el.replaceWith(a);
   });
 })();
+
+// 주소에 #위치가 있으면 이미지 로딩이 끝난 뒤 다시 정확히 그 위치로 스크롤
+(function () {
+  function go() {
+    if (!location.hash) return;
+    var el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (el) el.scrollIntoView({ block: 'start' });
+  }
+  if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+})();

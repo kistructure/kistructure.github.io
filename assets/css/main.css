@@ -282,3 +282,4 @@ a.item-link:hover { color: var(--kist-red); text-decoration: none; }
 .news-item:target { background: #FFF4F1; }
 .pub-item, .news-item { scroll-margin-top: 100px; }
 .pub-item:target { background: #FFF4F1; box-shadow: inset 4px 0 0 var(--kist-red); padding-left: 12px; }
+.pub-cover { height: 122px; object-fit: cover; }
