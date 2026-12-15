@@ -1,0 +1,17 @@
+# ============================================================
+#  메인 배너 슬라이드 (순서대로 5초마다 넘어갑니다)
+#  - 사진은 assets/img/hero/ 에 올리고 image에 파일 이름을 적으세요.
+#    가로로 긴 사진(예: 1920x800 이상)이 좋습니다.
+#  - image: pattern  →  처음 만든 기본 배너(빨간 원 + 복합재 패턴 디자인)
+#  - caption: 오른쪽 아래에 작게 표시되는 설명 (비워도 됨)
+# ============================================================
+- image: kist-jeonbuk-campus.jpg
+  caption: "KIST Jeonbuk Institute of Advanced Composite Materials"
+- image: pattern
+  caption: ""
+- image: hero-laminate.svg
+  caption: "[Placeholder] Composite laminate design"
+- image: hero-truss.svg
+  caption: "[Placeholder] Lightweight truss structures"
+- image: hero-mesh.svg
+  caption: "[Placeholder] Structural analysis"

@@ -9,3 +9,22 @@
     btn.setAttribute('aria-expanded', open);
   });
 })();
+
+// 메인 배너 슬라이드 (5초마다 자동 전환)
+(function () {
+  var slides = document.querySelectorAll('.hero-slide');
+  var dots = document.querySelectorAll('.hero-dots button');
+  if (slides.length < 2) return;
+  var i = 0, timer;
+  function show(n) {
+    slides[i].classList.remove('active'); if (dots[i]) dots[i].classList.remove('active');
+    i = (n + slides.length) % slides.length;
+    slides[i].classList.add('active'); if (dots[i]) dots[i].classList.add('active');
+  }
+  function start() { clearInterval(timer); timer = setInterval(function () { show(i + 1); }, 5000); }
+  dots.forEach(function (d, k) { d.addEventListener('click', function () { show(k); start(); }); });
+  var prev = document.querySelector('.hero-prev'), next = document.querySelector('.hero-next');
+  if (prev) prev.addEventListener('click', function () { show(i - 1); start(); });
+  if (next) next.addEventListener('click', function () { show(i + 1); start(); });
+  start();
+})();
