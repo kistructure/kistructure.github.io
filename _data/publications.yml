@@ -6,13 +6,13 @@
 # ============================================================
 
 international_journal:
-  - authors: "**[Author A]**, [Author B], **[Author C]**"
-    title: "[Placeholder] Title of an international journal paper"
-    venue: "Composite Structures"
-    details: "Vol. 000, 000000"
-    year: 2026
-    doi: ""
-    link: ""
+  - authors: "Thuan Ho-Nguyen-Tan, Young Jae Kim, Geun Sik Shin, Jun Yeon Hwang, Minkook Kim, Soon Ho Yoon"
+    title: "Anisotropic topology optimization and 3D printing for composite structures with tailored continuous carbon fiber paths"
+    venue: "Composites Part B: Engineering"
+    details: "Vol. 299, 112371"
+    year: 2025
+    doi: "10.1016/j.compositesb.2025.112371"
+    link: "https://www.sciencedirect.com/science/article/pii/S135983682500263X"
 
 domestic_journal:
   - authors: "**[저자 A]**, [저자 B]"
