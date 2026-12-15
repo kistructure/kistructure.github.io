@@ -7,14 +7,24 @@
 <ol class="pub-list">
   {% for p in group.items %}
   <li class="pub-item">
+    {% if p.cover and p.cover != "" %}
+    <img class="pub-cover" src="{{ '/assets/img/journals/' | append: p.cover | relative_url }}" alt="{{ p.venue }} cover" loading="lazy">
+    {% else %}
     <span class="pub-num">{{ counter }}</span>
-    <div>
+    {% endif %}
+    <div class="pub-text">
       <p class="pub-title">{{ p.title }}</p>
       <p class="pub-authors">{{ p.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
       <p class="pub-venue"><em>{{ p.venue }}</em>{% if p.details and p.details != "" %}, {{ p.details }}{% endif %} ({{ p.year }})
         {% if p.doi and p.doi != "" %}<a class="pub-link" href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">DOI</a>{% endif %}
         {% if p.link and p.link != "" %}<a class="pub-link" href="{{ p.link }}" target="_blank" rel="noopener">Link</a>{% endif %}
       </p>
+      {% if p.impact_factor and p.impact_factor != "" or p.jcr_top and p.jcr_top != "" %}
+      <p class="pub-metrics">
+        {% if p.impact_factor and p.impact_factor != "" %}<span class="metric">IF {{ p.impact_factor }}</span>{% endif %}
+        {% if p.jcr_top and p.jcr_top != "" %}<span class="metric red">JCR Top {{ p.jcr_top }}</span>{% endif %}
+      </p>
+      {% endif %}
     </div>
   </li>
   {% assign counter = counter | minus: 1 %}

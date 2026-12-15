@@ -1,11 +1,5 @@
 # 사진은 assets/img/gallery/ 에 올리고 image에 파일 이름을 적으세요.
 # image를 비워두면 빈 자리 표시가 나옵니다.
-- title: "[Placeholder] Lab opening"
-  date: 2026-12-01
-  image: ""
 - title: "2026 추계 복합재료학회"
   date: 2026-11-06
   image: "2026-ksce-fall.jpg"
-- title: "[Placeholder] Lab workshop"
-  date: 2026-10-01
-  image: ""

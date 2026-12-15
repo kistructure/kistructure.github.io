@@ -262,3 +262,8 @@ ul.plain { padding-left: 18px; margin: 0 0 8px; }
 .map-links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
 .btn-outline { padding: 6px 16px; border: 1px solid var(--kist-red); border-radius: 999px; font-size: .88rem; font-weight: 600; }
 .btn-outline:hover { background: var(--kist-red); color: #fff; text-decoration: none; }
+.pub-cover { width: 92px; flex-shrink: 0; align-self: flex-start; border-radius: 4px; box-shadow: 0 2px 10px rgba(0,0,0,.15); border: 1px solid var(--line); }
+.pub-text { display: flex; flex-direction: column; gap: 2px; }
+.pub-metrics { display: flex; gap: 6px; margin-top: 8px !important; }
+.metric { font-size: .78rem; font-weight: 700; padding: 2px 10px; border-radius: 4px; background: var(--bg-alt); color: var(--ink); border: 1px solid var(--line); }
+.metric.red { background: var(--kist-red); color: #fff; border-color: var(--kist-red); }

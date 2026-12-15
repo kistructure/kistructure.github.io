@@ -3,6 +3,8 @@
 #  연도별로 자동 정렬/그룹화됩니다.
 #  doi 또는 link 중 하나만 있어도 됩니다 (없으면 비워두세요).
 #  연구실 구성원 이름을 굵게 표시하려면 **이름** 으로 감싸세요.
+#  cover: 학술지 표지 이미지 (assets/img/journals/ 에 올리고 파일 이름 적기)
+#  impact_factor / jcr_top: 비워두면 표시되지 않습니다.
 # ============================================================
 
 international_journal:
@@ -13,6 +15,9 @@ international_journal:
     year: 2025
     doi: "10.1016/j.compositesb.2025.112371"
     link: "https://www.sciencedirect.com/science/article/pii/S135983682500263X"
+    cover: "composites-part-b.jpg"
+    impact_factor: "14.0"
+    jcr_top: "0.6%"
 
 domestic_journal:
   - authors: "**[저자 A]**, [저자 B]"
