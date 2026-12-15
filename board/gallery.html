@@ -8,9 +8,9 @@ permalink: /board/gallery/
   {% assign items = site.data.gallery | sort: "date" | reverse %}
   {% for g in items %}
   <figure class="gallery-item">
-    {% if g.image and g.image != "" %}
-      <a class="lightbox-link" href="{{ '/assets/img/gallery/' | append: g.image | relative_url }}" data-title="{{ g.title }}">
-        <img src="{{ '/assets/img/gallery/' | append: g.image | relative_url }}" alt="{{ g.title }}" loading="lazy">
+    {% if g.image and g.image != "" %}{% if g.image contains '/' %}{% assign img_src = g.image %}{% else %}{% assign img_src = '/assets/img/gallery/' | append: g.image %}{% endif %}
+      <a class="lightbox-link" href="{{ img_src | relative_url }}" data-title="{{ g.title }}">
+        <img src="{{ img_src | relative_url }}" alt="{{ g.title }}" loading="lazy">
       </a>
     {% else %}
       <div class="weave" aria-hidden="true"></div>

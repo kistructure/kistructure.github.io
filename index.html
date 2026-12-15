@@ -4,8 +4,10 @@ layout: default
 <section class="hero">
   <div class="hero-slides" aria-hidden="true">
     {% for sl in site.data.hero %}
-    <div class="hero-slide{% if forloop.first %} active{% endif %}{% if sl.image == 'pattern' %} is-pattern{% endif %}"{% if sl.image != 'pattern' %} style="background-image:url('{{ '/assets/img/hero/' | append: sl.image | relative_url }}')"{% endif %}>
-      {% if sl.image == 'pattern' %}<div class="hero-pattern"></div><div class="hero-ring"></div>{% endif %}
+    {% assign is_pattern = false %}{% if sl.pattern or sl.image == 'pattern' or sl.image == nil or sl.image == "" %}{% assign is_pattern = true %}{% endif %}
+    {% if sl.image contains '/' %}{% assign img_src = sl.image %}{% else %}{% assign img_src = '/assets/img/hero/' | append: sl.image %}{% endif %}
+    <div class="hero-slide{% if forloop.first %} active{% endif %}{% if is_pattern %} is-pattern{% endif %}"{% unless is_pattern %} style="background-image:url('{{ img_src | relative_url }}')"{% endunless %}>
+      {% if is_pattern %}<div class="hero-pattern"></div><div class="hero-ring"></div>{% endif %}
     </div>
     {% endfor %}
   </div>

@@ -5,7 +5,7 @@
   <article class="member-card">
     <div class="member-photo">
       {% if m.photo and m.photo != "" %}
-        <img src="{{ '/assets/img/members/' | append: m.photo | relative_url }}" alt="{{ m.name }}">
+        <img src="{% if m.photo contains '/' %}{% assign img_src = m.photo %}{% else %}{% assign img_src = '/assets/img/members/' | append: m.photo %}{% endif %}{{ img_src | relative_url }}" alt="{{ m.name }}">
       {% else %}
         <span class="initials" aria-hidden="true">{{ m.name | remove: '[' | slice: 0, 1 }}</span>
       {% endif %}

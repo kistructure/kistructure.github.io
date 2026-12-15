@@ -3,6 +3,13 @@
 이 홈페이지는 **GitHub Pages + Jekyll**로 만들어졌습니다. 대부분의 내용은 `_data/` 폴더의
 텍스트 파일(YAML)만 고치면 자동으로 반영됩니다. 수정 후 1~2분 뒤 https://kistructure.github.io 에 반영됩니다.
 
+## 가장 쉬운 방법: Pages CMS (화면에서 편집)
+1. https://app.pagescms.org 에 접속해 **Sign in with GitHub**로 로그인합니다.
+2. 처음 한 번은 Pages CMS GitHub 앱을 `kistructure` 조직에 설치(허용)하라는 안내가 나옵니다. `kistructure.github.io` 저장소를 허용하세요.
+3. 저장소 `kistructure/kistructure.github.io` → 브랜치 `main` 을 고릅니다.
+4. 왼쪽 메뉴에서 Members, Publications, News, Gallery 등을 골라 입력칸을 채우고 **Save** 를 누르면 1~2분 뒤 사이트에 반영됩니다.
+   사진은 각 사진 칸에서 바로 업로드할 수 있습니다.
+
 ## GitHub 웹에서 바로 고치는 법
 1. https://github.com/kistructure/kistructure.github.io 에서 고칠 파일을 엽니다.
 2. 오른쪽 위 연필 아이콘(✏️ Edit)을 누릅니다.

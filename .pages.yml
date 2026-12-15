@@ -1,0 +1,135 @@
+# Pages CMS 설정 (https://app.pagescms.org 에서 GUI로 편집)
+media:
+  - name: members
+    label: 구성원 사진
+    input: assets/img/members
+    output: /assets/img/members
+  - name: journals
+    label: 학술지 표지
+    input: assets/img/journals
+    output: /assets/img/journals
+  - name: gallery
+    label: 갤러리 사진
+    input: assets/img/gallery
+    output: /assets/img/gallery
+  - name: hero
+    label: 메인 배너
+    input: assets/img/hero
+    output: /assets/img/hero
+  - name: facilities
+    label: 장비 사진
+    input: assets/img/facilities
+    output: /assets/img/facilities
+
+components:
+  member:
+    label: 구성원
+    type: object
+    fields:
+      - { name: name, label: 이름 (영문), type: string, required: true }
+      - { name: name_ko, label: 이름 (한글), type: string }
+      - { name: position, label: 직위 / 과정, type: string }
+      - { name: affiliation, label: 소속, type: string }
+      - { name: current, label: "현재 소속 (Alumni용)", type: string }
+      - { name: email, label: 이메일, type: string }
+      - { name: phone, label: 전화, type: string }
+      - { name: office, label: 연구실 위치, type: string }
+      - { name: photo, label: 사진, type: image, options: { media: members } }
+      - { name: interests, label: 관심 분야, type: string, list: true }
+      - { name: education, label: Education, type: string, list: true }
+      - { name: experience, label: Experience, type: string, list: true }
+  paper:
+    label: 논문
+    type: object
+    fields:
+      - { name: title, label: 제목, type: string, required: true }
+      - { name: authors, label: "저자 (구성원은 **이름** 으로 굵게)", type: text }
+      - { name: venue, label: 학술지 / 학회명, type: string }
+      - { name: details, label: "권호, 페이지 (예: Vol. 299, 112371)", type: string }
+      - { name: year, label: 연도, type: number }
+      - { name: date, label: "게재 월 (YYYY-MM, 같은 연도 안 정렬용)", type: string }
+      - { name: doi, label: "DOI (예: 10.1016/j.xxx)", type: string }
+      - { name: link, label: 원문 링크, type: string }
+      - { name: cover, label: 학술지 표지, type: image, options: { media: journals } }
+      - { name: impact_factor, label: Impact Factor, type: string }
+      - { name: jcr_top, label: "JCR Top % (예: 4.7%)", type: string }
+  facility:
+    label: 장비 / 소프트웨어
+    type: object
+    fields:
+      - { name: name, label: 이름, type: string, required: true }
+      - { name: model, label: 제조사 / 모델, type: string }
+      - { name: description, label: 설명, type: text }
+      - { name: image, label: 사진, type: image, options: { media: facilities } }
+
+content:
+  - name: members
+    label: Members (구성원)
+    type: file
+    path: _data/members.yml
+    fields:
+      - { name: pi, label: PI, component: member, list: true }
+      - { name: engineer, label: Engineer, component: member, list: true }
+      - { name: postdoc, label: Post-doc, component: member, list: true }
+      - { name: students, label: Students, component: member, list: true }
+      - { name: interns, label: Interns, component: member, list: true }
+      - { name: alumni, label: Alumni, component: member, list: true }
+
+  - name: publications
+    label: Publications (논문)
+    type: file
+    path: _data/publications.yml
+    fields:
+      - { name: international_journal, label: International Journal, component: paper, list: true }
+      - { name: domestic_journal, label: Domestic Journal, component: paper, list: true }
+      - { name: international_conference, label: International Conference, component: paper, list: true }
+      - { name: domestic_conference, label: Domestic Conference, component: paper, list: true }
+
+  - name: news
+    label: News (소식)
+    type: file
+    path: _data/news.yml
+    list: true
+    fields:
+      - { name: date, label: 날짜, type: date, options: { format: "yyyy-MM-dd" } }
+      - { name: title, label: 제목, type: string, required: true }
+      - { name: body, label: 내용, type: text }
+
+  - name: gallery
+    label: Gallery (사진)
+    type: file
+    path: _data/gallery.yml
+    list: true
+    fields:
+      - { name: title, label: 제목, type: string, required: true }
+      - { name: date, label: 날짜, type: date, options: { format: "yyyy-MM-dd" } }
+      - { name: image, label: 사진, type: image, options: { media: gallery } }
+
+  - name: hero
+    label: 메인 배너 슬라이드
+    type: file
+    path: _data/hero.yml
+    list: true
+    fields:
+      - { name: image, label: 배너 사진 (가로로 긴 사진), type: image, options: { media: hero } }
+      - { name: pattern, label: "사진 대신 기본 디자인 배너 사용", type: boolean }
+
+  - name: research
+    label: Research Topics (연구 분야)
+    type: file
+    path: _data/research.yml
+    list: true
+    fields:
+      - { name: title, label: 제목, type: string, required: true }
+      - { name: summary, label: 요약, type: text }
+      - { name: details, label: 상세 설명, type: text }
+      - { name: keywords, label: 키워드, type: string, list: true }
+      - { name: image, label: 이미지, type: image, options: { media: hero } }
+
+  - name: facilities
+    label: Facilities (장비 / 소프트웨어)
+    type: file
+    path: _data/facilities.yml
+    fields:
+      - { name: experimental, label: Experimental Facilities, component: facility, list: true }
+      - { name: software, label: Software, component: facility, list: true }

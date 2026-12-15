@@ -4,7 +4,7 @@
   <article class="card facility-card">
     <div class="card-media">
       {% if f.image and f.image != "" %}
-        <img src="{{ '/assets/img/facilities/' | append: f.image | relative_url }}" alt="{{ f.name }}">
+        <img src="{% if f.image contains '/' %}{% assign img_src = f.image %}{% else %}{% assign img_src = '/assets/img/facilities/' | append: f.image %}{% endif %}{{ img_src | relative_url }}" alt="{{ f.name }}">
       {% else %}
         <div class="weave" aria-hidden="true"></div>
       {% endif %}
