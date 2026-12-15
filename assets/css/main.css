@@ -280,3 +280,5 @@ ul.plain { padding-left: 18px; margin: 0 0 8px; }
 a.item-link { color: inherit; }
 a.item-link:hover { color: var(--kist-red); text-decoration: none; }
 .news-item:target { background: #FFF4F1; }
+.pub-item, .news-item { scroll-margin-top: 100px; }
+.pub-item:target { background: #FFF4F1; box-shadow: inset 4px 0 0 var(--kist-red); padding-left: 12px; }

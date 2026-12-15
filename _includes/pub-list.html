@@ -7,7 +7,7 @@
 <ol class="pub-list">
   {% assign sorted_items = group.items | sort: "date" | reverse %}
   {% for p in sorted_items %}
-  <li class="pub-item">
+  <li class="pub-item" id="pub-{{ p.title | slugify | truncate: 60, '' }}">
     {% if p.cover and p.cover != "" %}
     <img class="pub-cover" src="{% if p.cover contains '/' %}{% assign img_src = p.cover %}{% else %}{% assign img_src = '/assets/img/journals/' | append: p.cover %}{% endif %}{{ img_src | relative_url }}" alt="{{ p.venue }} cover" loading="lazy">
     {% elsif include.category contains "journal" %}
