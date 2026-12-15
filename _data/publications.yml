@@ -8,6 +8,18 @@
 # ============================================================
 
 international_journal:
+  - authors: "Jeong Hwan Kim, Jiwon Jung, Hoil Choi, Gun Jin Yun"
+    title: "A novel multiscale intra- and interlaminar fatigue life prediction framework for CFRP laminate composites"
+    venue: "International Journal of Fatigue"
+    details: "Vol. 216, 110048"
+    year: 2026
+    date: "2026-12"
+    doi: "10.1016/j.ijfatigue.2026.110048"
+    link: "https://www.sciencedirect.com/science/article/pii/S0142112326005694"
+    cover: "international-journal-of-fatigue.jpg"
+    impact_factor: "7.0"
+    jcr_top: "7.1%"
+
   - authors: "Kyoungmin Park, Yuna Oh, Won Jang, Chingu Kim, Soon Ho Yoon, Minkook Kim, Eunho Kim, Jaesang Yu"
     title: "Effect of stacking sequence and fiber hybridization on low-velocity impact damage of composite overwrapped pressure vessels: Experimental and numerical analysis"
     venue: "Composites Part B: Engineering"
