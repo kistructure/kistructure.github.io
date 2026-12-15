@@ -17,7 +17,7 @@
 | 연구실 주소, 이메일, 전화, 소속, KIST 로고 | `_config.yml` |
 | 상단 메뉴 | `_data/navigation.yml` |
 | 연구 분야 (Research Topics, 메인 화면) | `_data/research.yml` |
-| 구성원 (PI / Post-doc / Students / Interns) | `_data/members.yml` + 사진은 `assets/img/members/` |
+| 구성원 (PI / Post-doc / Students / Interns / Alumni) | `_data/members.yml` + 사진은 `assets/img/members/` |
 | 논문 (4개 카테고리) | `_data/publications.yml` |
 | 뉴스 | `_data/news.yml` |
 | 갤러리 | `_data/gallery.yml` + 사진은 `assets/img/gallery/` |

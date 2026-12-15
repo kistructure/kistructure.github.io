@@ -14,8 +14,9 @@
       <h3>{{ m.name }}{% if m.name_ko %} <span class="ko">{{ m.name_ko }}</span>{% endif %}</h3>
       <p class="member-position">{{ m.position }}</p>
       {% if m.affiliation %}<p class="muted">{{ m.affiliation }}</p>{% endif %}
+      {% if m.current and m.current != "" %}<p class="muted">Now: {{ m.current }}</p>{% endif %}
       <ul class="member-contact">
-        {% if m.email %}<li><span>Email</span> <a href="mailto:{{ m.email }}">{{ m.email }}</a></li>{% endif %}
+        {% if m.email and m.email != "" %}<li><span>Email</span> <a href="mailto:{{ m.email }}">{{ m.email }}</a></li>{% endif %}
         {% if m.phone %}<li><span>Tel</span> {{ m.phone }}</li>{% endif %}
         {% if m.office %}<li><span>Office</span> {{ m.office }}</li>{% endif %}
       </ul>

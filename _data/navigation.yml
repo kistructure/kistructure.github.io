@@ -9,6 +9,7 @@
     - { title: Post-doc, url: /members/postdoc/ }
     - { title: Students, url: /members/students/ }
     - { title: Interns, url: /members/interns/ }
+    - { title: Alumni, url: /members/alumni/ }
 - title: Publications
   children:
     - { title: International Journal, url: /publications/international-journal/ }

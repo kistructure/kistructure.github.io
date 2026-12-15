@@ -54,3 +54,18 @@ interns:
     email: "[email@example.com]"
     photo: ""
     interests: [Research interest]
+
+# 졸업생/수료생. current에 현재 소속을 적으면 카드에 표시됩니다.
+alumni:
+  - name: "[Alumni Name]"
+    name_ko: "[이름]"
+    position: "M.S. (2026)"
+    current: "[Current position, Company/Institution]"
+    email: ""
+    photo: ""
+  - name: "[Alumni Name]"
+    name_ko: "[이름]"
+    position: "Undergraduate Intern (2025–2026)"
+    current: "[Current position, Company/Institution]"
+    email: ""
+    photo: ""
