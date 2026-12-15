@@ -6,7 +6,6 @@ layout: default
     {% for sl in site.data.hero %}
     <div class="hero-slide{% if forloop.first %} active{% endif %}{% if sl.image == 'pattern' %} is-pattern{% endif %}"{% if sl.image != 'pattern' %} style="background-image:url('{{ '/assets/img/hero/' | append: sl.image | relative_url }}')"{% endif %}>
       {% if sl.image == 'pattern' %}<div class="hero-pattern"></div><div class="hero-ring"></div>{% endif %}
-      {% if sl.caption and sl.caption != "" %}<span class="hero-caption">{{ sl.caption }}</span>{% endif %}
     </div>
     {% endfor %}
   </div>
