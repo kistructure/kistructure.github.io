@@ -67,7 +67,7 @@ layout: default
         <a href="{{ '/publications/international-journal/' | relative_url }}" class="more">More &rarr;</a>
       </div>
       <ul class="news-list compact">
-        {% assign recent = site.data.publications.international_journal | sort: "year" | reverse %}
+        {% assign recent = site.data.publications.international_journal | sort: "date" | reverse %}
         {% for p in recent limit: 3 %}
         <li class="news-item"><time>{{ p.year }}</time><div><h3>{{ p.title }}</h3><p class="muted"><em>{{ p.venue }}</em></p></div></li>
         {% endfor %}

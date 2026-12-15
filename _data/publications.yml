@@ -1,6 +1,6 @@
 # ============================================================
 #  논문 목록 — 카테고리별로 위에 새 논문을 추가하세요.
-#  연도별로 자동 정렬/그룹화됩니다.
+#  연도별로 묶이고, 같은 연도 안에서는 date(YYYY-MM)가 최신인 논문이 위에 옵니다.
 #  doi 또는 link 중 하나만 있어도 됩니다 (없으면 비워두세요).
 #  연구실 구성원 이름을 굵게 표시하려면 **이름** 으로 감싸세요.
 #  cover: 학술지 표지 이미지 (assets/img/journals/ 에 올리고 파일 이름 적기)
@@ -8,11 +8,120 @@
 # ============================================================
 
 international_journal:
+  - authors: "Kyoungmin Park, Yuna Oh, Won Jang, Chingu Kim, Soon Ho Yoon, Minkook Kim, Eunho Kim, Jaesang Yu"
+    title: "Effect of stacking sequence and fiber hybridization on low-velocity impact damage of composite overwrapped pressure vessels: Experimental and numerical analysis"
+    venue: "Composites Part B: Engineering"
+    details: "Vol. 329, 114211"
+    year: 2026
+    date: "2026-12"
+    doi: "10.1016/j.compositesb.2026.114211"
+    link: "https://www.sciencedirect.com/science/article/pii/S1359836826008322"
+    cover: "composites-part-b.jpg"
+    impact_factor: "14.0"
+    jcr_top: "0.6%"
+
+  - authors: "Anand Prakash Jaiswal, Thuan Ho-Nguyen-Tan, Gonui Hong, Dahoon Ahn, Soon Ho Yoon, Minkook Kim"
+    title: "Enhancing electrical and magnetic performance of carbon fiber polymer composites with Fe3Si for lightweight, high-efficiency synchronous reluctance motor rotors"
+    venue: "Advanced Composites and Hybrid Materials"
+    details: "Published online"
+    year: 2026
+    date: "2026-10"
+    doi: "10.1007/s42114-026-02133-7"
+    link: "https://link.springer.com/article/10.1007/s42114-026-02133-7"
+    cover: ""
+    impact_factor: "15.5"
+    jcr_top: "5.7%"
+
+  - authors: "Gurpreet Singh, Amanpreet Kaur, Minkook Kim, Soon Ho Yoon, Jun Woo Lim"
+    title: "MXene-reduced graphene oxide composite carbon felt electrode for enhanced performance in vanadium redox flow batteries"
+    venue: "Composite Structures"
+    details: "Vol. 397, 120881"
+    year: 2026
+    date: "2026-10"
+    doi: "10.1016/j.compstruct.2026.120881"
+    link: "https://www.sciencedirect.com/science/article/pii/S0263822326008469"
+    cover: ""
+    impact_factor: "7.8"
+    jcr_top: "4.7%"
+
+  - authors: "Abdulrahman Adeiza Musa, Min Gyu Kim, Anand Prakash Jaiswal, Thuan Ho-Nguyen-Tan, Jaesang Yu, Soon Ho Yoon, Azikiwe Peter Onwualu, Minkook Kim"
+    title: "Experimental and numerical investigation on the dynamic impact response of hat-shaped basalt fiber-reinforced polymer composite structures with improved interfacial properties"
+    venue: "Polymer Composites"
+    details: "Vol. 47, No. S2"
+    year: 2026
+    date: "2026-03"
+    doi: "10.1002/pc.70964"
+    link: "https://4spepublications.onlinelibrary.wiley.com/doi/full/10.1002/pc.70964"
+    cover: ""
+    impact_factor: "4.9"
+    jcr_top: "27.1%"
+
+  - authors: "Amanpreet Kaur, Minkook Kim, Soon Ho Yoon, Jun Woo Lim"
+    title: "Highly efficient SnO2-dispersed sulfonated poly(ether ether ketone) composite membrane for vanadium redox flow batteries"
+    venue: "Journal of Power Sources"
+    details: "Vol. 665, 239099"
+    year: 2026
+    date: "2026-02"
+    doi: "10.1016/j.jpowsour.2025.239099"
+    link: "https://www.sciencedirect.com/science/article/pii/S0378775325029362"
+    cover: ""
+    impact_factor: "8.4"
+    jcr_top: "15.9%"
+
+  - authors: "Woosuk Jang, Daeik Jang, Jinho Bang, Junha Park, Sang-Yeop Chung, Minkook Kim, Beomjoo Yang"
+    title: "Multi-layer cement composites for absorption-dominant electromagnetic interference shielding with recycled carbon fibers"
+    venue: "Journal of Building Engineering"
+    details: "Vol. 115, 114530"
+    year: 2025
+    date: "2025-12"
+    doi: "10.1016/j.jobe.2025.114530"
+    link: "https://www.sciencedirect.com/science/article/pii/S2352710225027676"
+    cover: ""
+    impact_factor: "8.1"
+    jcr_top: "7.3%"
+
+  - authors: "Abdulrahman Adeiza Musa, Junha Park, Gonui Hong, Soon Ho Yoon, Azikiwe Peter Onwualu, Minkook Kim"
+    title: "Development of high-performance basalt fiber-reinforced polymer composite using a nanocellulose-based surface modification strategy"
+    venue: "Composites Part A: Applied Science and Manufacturing"
+    details: "Vol. 199, 109191"
+    year: 2025
+    date: "2025-12"
+    doi: "10.1016/j.compositesa.2025.109191"
+    link: "https://www.sciencedirect.com/science/article/pii/S1359835X25004853"
+    cover: ""
+    impact_factor: "8.2"
+    jcr_top: "12.7%"
+
+  - authors: "Thuan Ho-Nguyen-Tan, Gonui Hong, Anand Prakash Jaiswal, Yuna Oh, Kwak Jin Bae, Jaesang Yu, Minkook Kim, Soon Ho Yoon"
+    title: "Fiber distortion impact on the bending deformation of laminated fan blade structures: A numerical and experimental study"
+    venue: "Composites Part B: Engineering"
+    details: "Vol. 305, 112670"
+    year: 2025
+    date: "2025-10"
+    doi: "10.1016/j.compositesb.2025.112670"
+    link: "https://www.sciencedirect.com/science/article/pii/S1359836825005712"
+    cover: "composites-part-b.jpg"
+    impact_factor: "14.0"
+    jcr_top: "0.6%"
+
+  - authors: "Hoil Choi, Hyoung Jun Lim, Dongwon Ha, Jeong Hwan Kim, Gun Jin Yun"
+    title: "Multiscale stochastic fatigue analysis of CFRP laminate composites with Bayesian calibration-based characterization method"
+    venue: "Composite Structures"
+    details: "Vol. 363, 119139"
+    year: 2025
+    date: "2025-07"
+    doi: "10.1016/j.compstruct.2025.119139"
+    link: "https://www.sciencedirect.com/science/article/pii/S0263822325003046"
+    cover: ""
+    impact_factor: "7.8"
+    jcr_top: "4.7%"
+
   - authors: "Thuan Ho-Nguyen-Tan, Young Jae Kim, Geun Sik Shin, Jun Yeon Hwang, Minkook Kim, Soon Ho Yoon"
     title: "Anisotropic topology optimization and 3D printing for composite structures with tailored continuous carbon fiber paths"
     venue: "Composites Part B: Engineering"
     details: "Vol. 299, 112371"
     year: 2025
+    date: "2025-06"
     doi: "10.1016/j.compositesb.2025.112371"
     link: "https://www.sciencedirect.com/science/article/pii/S135983682500263X"
     cover: "composites-part-b.jpg"

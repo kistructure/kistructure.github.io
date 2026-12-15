@@ -5,10 +5,13 @@
 {% for group in by_year %}
 <h2 class="year-heading">{{ group.name }}</h2>
 <ol class="pub-list">
-  {% for p in group.items %}
+  {% assign sorted_items = group.items | sort: "date" | reverse %}
+  {% for p in sorted_items %}
   <li class="pub-item">
     {% if p.cover and p.cover != "" %}
     <img class="pub-cover" src="{{ '/assets/img/journals/' | append: p.cover | relative_url }}" alt="{{ p.venue }} cover" loading="lazy">
+    {% elsif include.category contains "journal" %}
+    <div class="pub-cover placeholder" aria-hidden="true"><span>{{ p.venue }}</span></div>
     {% else %}
     <span class="pub-num">{{ counter }}</span>
     {% endif %}
