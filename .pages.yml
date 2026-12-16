@@ -36,8 +36,6 @@ components:
       - { name: office, label: 연구실 위치, type: string }
       - { name: photo, label: 사진, type: image, options: { media: members } }
       - { name: interests, label: 관심 분야, type: string, list: true }
-      - { name: education, label: Education, type: string, list: true }
-      - { name: experience, label: Experience, type: string, list: true }
   paper:
     label: 논문
     type: object

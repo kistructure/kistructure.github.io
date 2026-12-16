@@ -15,13 +15,6 @@ pi:
     office: "연구3동 R3351"
     photo: "hoil-choi.jpg"
     interests: [Composite Materials, FE Simulation, AI-driven Design]
-    education:
-      - "[Ph.D.], [Major], [University], [Year]"
-      - "[M.S.], [Major], [University], [Year]"
-      - "[B.S.], [Major], [University], [Year]"
-    experience:
-      - "[Year–Present] [Position], KIST"
-      - "[Year–Year] [Position], [Institution]"
 
 engineer:
   - name: "[Engineer Name]"
@@ -38,8 +31,6 @@ postdoc:
     email: "[email@example.com]"
     photo: ""
     interests: [Research interest 1, Research interest 2]
-    education:
-      - "[Ph.D.], [Major], [University], [Year]"
 
 students:
   - name: "[Student Name]"
