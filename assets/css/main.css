@@ -283,6 +283,6 @@ a.item-link:hover { color: var(--kist-red); text-decoration: none; }
 .pub-item, .news-item { scroll-margin-top: 100px; }
 .pub-item:target { background: #FFF4F1; box-shadow: inset 4px 0 0 var(--kist-red); padding-left: 12px; }
 .pub-cover { height: 122px; object-fit: cover; }
-.hero { touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: grab; }
+.hero { touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: pointer; }
 .hero.dragging { cursor: grabbing; }
 .hero a, .hero button { cursor: pointer; }

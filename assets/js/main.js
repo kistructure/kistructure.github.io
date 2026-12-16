@@ -48,6 +48,11 @@
   hero.addEventListener('pointerleave', end);
   // 드래그한 뒤에는 버튼/링크 클릭이 눌리지 않게
   hero.addEventListener('click', function (e) { if (dragged) { e.preventDefault(); e.stopPropagation(); dragged = false; } }, true);
+  // 그냥 클릭/터치해도 다음 배너로 (버튼·링크·화살표 제외)
+  hero.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.target.closest('a, button, .hero-controls')) return;
+    show(i + 1); start();
+  });
   hero.addEventListener('dragstart', function (e) { e.preventDefault(); });
   start();
 })();
