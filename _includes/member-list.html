@@ -20,6 +20,9 @@
         {% if m.phone %}<li><span>Tel</span> {% include protect.html value=m.phone type="tel" %}</li>{% endif %}
         {% if m.office %}<li><span>Office</span> {{ m.office }}</li>{% endif %}
       </ul>
+      {% if m.scholar and m.scholar != "" %}
+      <p class="member-links"><a class="scholar-link" href="{{ m.scholar }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-6.18 9.5v3.5L12 19l6.18-3v-3.5L12 16l-6.18-3.5z"/></svg>Google Scholar</a></p>
+      {% endif %}
       {% if m.interests %}
       <div class="tags">{% for t in m.interests %}<span class="tag">{{ t }}</span>{% endfor %}</div>
       {% endif %}
