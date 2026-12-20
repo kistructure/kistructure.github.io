@@ -15,7 +15,7 @@ pi:
     office: "연구3동 R3351"
     scholar: "https://scholar.google.co.kr/citations?user=gmW9uDkAAAAJ&hl=ko&oi=ao"
     photo: "hoil-choi.jpg"
-    interests: [Composite Materials, FE Simulation, Damage Mechanics, AI-driven Design]
+    interests: ["Composite Structures", "Finite Element Analysis", "Damage & Failure Mechanics", "AI-driven Structural Design"]
 
 engineer:
   - name: "[Engineer Name]"
