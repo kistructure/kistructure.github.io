@@ -289,5 +289,3 @@ a.item-link:hover { color: var(--kist-red); text-decoration: none; }
 .member-links { margin: 4px 0 8px !important; }
 .scholar-link { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border: 1px solid var(--kist-red); border-radius: 999px; font-size: .82rem; font-weight: 600; }
 .scholar-link:hover { background: var(--kist-red); color: #fff; text-decoration: none; }
-.footer-bottom-row { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-.visitors b { color: #fff; font-weight: 600; }

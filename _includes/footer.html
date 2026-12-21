@@ -17,8 +17,5 @@
       Tel: {% include protect.html value=site.lab.phone type="tel" %}</p>
     </div>
   </div>
-  <div class="container footer-bottom"><div class="footer-bottom-row"><span>&copy; {{ site.time | date: '%Y' }} {{ site.lab.name }}. All rights reserved.</span>{% if site.goatcounter and site.goatcounter != "" %}<span class="visitors" data-gc="{{ site.goatcounter }}" hidden>Today <b class="v-today">-</b> &nbsp;·&nbsp; Total <b class="v-total">-</b></span>{% endif %}</div></div>
-{% if site.goatcounter and site.goatcounter != "" %}
-<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-{% endif %}
+  <div class="container footer-bottom"><div>&copy; {{ site.time | date: '%Y' }} {{ site.lab.name }}. All rights reserved.</div></div>
 </footer>
