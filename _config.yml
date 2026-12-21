@@ -33,6 +33,9 @@ lab:
     - { title: "네이버 지도", url: "https://map.naver.com/p/search/%EC%A0%84%EB%B6%81%20%EC%99%84%EC%A3%BC%EA%B5%B0%20%EB%B4%89%EB%8F%99%EC%9D%8D%20%EC%B6%94%EB%8F%99%EB%A1%9C%2092%20%ED%95%9C%EA%B5%AD%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%97%B0%EA%B5%AC%EC%9B%90" }
     - { title: "카카오맵", url: "https://map.kakao.com/?q=%EC%A0%84%EB%B6%81%20%EC%99%84%EC%A3%BC%EA%B5%B0%20%EB%B4%89%EB%8F%99%EC%9D%8D%20%EC%B6%94%EB%8F%99%EB%A1%9C%2092%20%ED%95%9C%EA%B5%AD%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%97%B0%EA%B5%AC%EC%9B%90" }
 
+# 방문자 수: goatcounter.com 에서 만든 코드 이름 (예: kistructure). 비워두면 방문자 수가 표시되지 않습니다.
+goatcounter: ""
+
 url: "https://kistructure.github.io"
 baseurl: ""
 

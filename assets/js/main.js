@@ -104,3 +104,17 @@
   window.addEventListener('load', function () { go(); setTimeout(go, 300); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(go);
 })();
+
+// 방문자 수 (GoatCounter): 오늘 / 전체 페이지뷰
+(function () {
+  var el = document.querySelector('.visitors');
+  if (!el) return;
+  var base = 'https://' + el.getAttribute('data-gc') + '.goatcounter.com/counter/TOTAL.json';
+  var d = new Date(), today = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  function get(url, sel) {
+    return fetch(url).then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (j) { el.querySelector(sel).textContent = j.count; });
+  }
+  Promise.all([get(base, '.v-total'), get(base + '?start=' + today, '.v-today')])
+    .then(function () { el.hidden = false; }).catch(function () {});
+})();
